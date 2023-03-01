@@ -1,1 +1,0 @@
-Deze week hebben we onderzocht welke materialen en technieken bruikbaar zijn voor ons 
