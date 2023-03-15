@@ -6,4 +6,9 @@ Na deze sessie zijn de volgende dingen veranderd:
 - geen kogellager meer maar werken met kogelpotjes
 - ijzeren verzwaring niet meer nodig 
 
+Planning voor volgende keer:
+- Gat boren in het midden van de houten schijf en de bovenste plaat 
+- Testen of de raam-uitzetters werken
+- Kogelpotjes bevestigen en testen
+- Testen of een kogellager in het midden inderdaad niet meer nodig is
 
