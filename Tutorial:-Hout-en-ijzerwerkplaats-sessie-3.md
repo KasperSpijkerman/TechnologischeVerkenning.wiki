@@ -6,3 +6,9 @@ Als laatste heb ik vandaag de middelste bout beter bevestigd door metalen ringet
 
 ![sessie_3_2](https://user-images.githubusercontent.com/112951951/226573499-aac3fd09-ad6d-4a69-be40-b1682707edb6.jpg)
 
+Volgende keer:
+- Andere kogelpotjes
+- Meer demping
+- Buitenste telefoonhouder verstevigen
+
+
